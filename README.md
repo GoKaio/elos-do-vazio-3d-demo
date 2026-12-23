@@ -18,11 +18,10 @@
 
 ## 🎬 Trailer Oficial da Demo
 
-[![Assistir ao Trailer Oficial de Elos do Vazio 3D](docs/trailer/trailer_thumb.png)](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/latest)
+https://github.com/user-attachments/assets/1baa9291-1404-4375-8519-0e041b086705
 
-- **Vídeo:** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC) — anexado na [**Release mais recente**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/latest).
+- **Versão HD 720p (download direto):** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC, 30.7 MB) na [**Release v0.1.0-demo**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/tag/v0.1.0-demo).
 - **Roteiro & guia de exportação (GitHub + Instagram Reels/Stories):** [`docs/trailer_storyboard.md`](docs/trailer_storyboard.md).
-- *Dica para publicação:* ao criar a Release no GitHub, arraste `ElosDoVazio_3D_Demo_Trailer.mp4` também para o corpo da descrição da Release para ativar o **player nativo inline**!
 
 ---
 
