@@ -18,9 +18,9 @@
 
 ## 🎬 Trailer Oficial da Demo
 
-https://github.com/user-attachments/assets/1baa9291-1404-4375-8519-0e041b086705
+https://github.com/user-attachments/assets/c8dfff46-237c-4bb2-ba45-c4be044df6d1
 
-- **Versão HD 720p (download direto):** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC, 30.7 MB) na [**Release v0.1.0-demo**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/tag/v0.1.0-demo).
+- **Versão HD 720p (download direto):** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC, 33.4 MB) na [**Release v0.1.0-demo**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/tag/v0.1.0-demo).
 - **Roteiro & guia de exportação (GitHub + Instagram Reels/Stories):** [`docs/trailer_storyboard.md`](docs/trailer_storyboard.md).
 
 ---
@@ -36,8 +36,10 @@ https://github.com/user-attachments/assets/1baa9291-1404-4375-8519-0e041b086705
    Get-FileHash .\ElosDoVazio_3D_Demo_Windows.zip -Algorithm SHA256
    Get-Content .\ElosDoVazio_3D_Demo_Windows.zip.sha256
    ```
-4. Extraia o `.zip` e execute `ElosDoVazio_Demo.exe` (build exportado) **ou** `Jogar_ElosDoVazio_Demo.bat` (build portátil com Godot 4.7+).
-   - Para compilar o instalador personalizado Windows (`.exe`), abra `installer\ElosDoVazio_Demo.iss` no **Inno Setup 6**.
+4. Extraia o `.zip` e execute **`ElosDoVazio_3D_Demo_Setup.exe`** (instalador nativo Inno Setup 6 com atalhos e desinstalador — **não precisa do Godot instalado!**).
+   - SHA-256 do `.zip` (`89.86 MB`): `16c7e010b0fae049f4b8573ab736d14347e356138fee7120041509db027d447a`
+   - SHA-256 do `Setup.exe` (`89.42 MB`): `05b7df798cbaee57ba167a92b40feef471da25872be098c02989810ee142bd42`
+   - O código-fonte do instalador (`installer\ElosDoVazio_Demo.iss`) também acompanha o pacote.
 
 ### Requisitos Mínimos
 - **SO:** Windows 10 / 11 (64-bit)
