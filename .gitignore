@@ -1,0 +1,21 @@
+# Godot 4 cache & temporary files
+.godot/
+*.tmp
+*.log
+*.import~
+__pycache__/
+*.pyc
+
+# Binários / pacotes de release (anexar na aba GitHub Releases)
+*.exe
+*.zip
+*.zip.sha256
+*.avi
+*.mp4
+release_demo/build/
+release_demo/staging/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

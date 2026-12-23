@@ -1,0 +1,38 @@
+name: Demo Integrity Check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check brand assets and README links
+        run: |
+          test -f assets/brand/logo_jogo.png
+          test -f assets/brand/logo_studio.png
+          test -f assets/brand/logo_jogo.ico
+          test -f docs/trailer/trailer_thumb.png
+          grep -q "assets/brand/logo_jogo.png" README.md
+          grep -q "https://github.com/GoKaio/elos-do-vazio" README.md
+          echo "Brand & README check OK"
+
+      - name: Static audit (if godot_remake is present)
+        run: |
+          if [ -d godot_remake ]; then
+            python -B -X utf8 godot_remake/tests/audit.py
+            python -B -X utf8 godot_remake/tests/audit_rigs.py
+          else
+            echo "godot_remake/ not vendored in this branch — skipping GDScript audit."
+          fi
