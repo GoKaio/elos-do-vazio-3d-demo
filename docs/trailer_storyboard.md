@@ -1,7 +1,7 @@
 # Roteiro e Storyboard — Trailer Oficial da Demo 3D (`Elos do Vazio`)
 
-**Duração alvo:** ~50 segundos (1280×720 @ 30 fps, 16:9 H.264 MP4, áudio AAC 48 kHz estéreo)  
-**Identidade:** GoKaio · GozyGrid Studios · Casa da Foto Studio  
+**Duração alvo:** ~50 segundos (1280×720 @ 30 fps, 16:9 H.264 MP4, áudio AAC 48 kHz estéreo)
+**Identidade:** GoKaio · GozyGrid Studios
 **Assets de marca usados:**
 - `res://assets/ui/brand/logo_studio.png` (GozyGrid Studios)
 - `res://assets/ui/brand/logo_jogo.png` (Elos do Vazio)
@@ -13,7 +13,7 @@
 | Tempo | Cena / Ato | Câmera & Ação | Overlay / Texto | Áudio / SFX |
 |---|---|---|---|---|
 | `00:00 – 00:01.8` | **Abertura Godot** | Cartela dark mode com emblema Godot Engine 4 | `FEITO COM GODOT ENGINE 4` | `ui_hover` + entrada suave |
-| `00:01.8 – 00:03.6` | **Cartela de Estúdio** | `logo_studio.png` centralizado + linha âmbar/esmeralda | `GOKAIO · GOZYGRID STUDIOS · CASA DA FOTO STUDIO` | `ui_page` |
+| `00:01.8 – 00:03.6` | **Cartela de Estúdio** | `logo_studio.png` centralizado + linha âmbar/esmeralda | `GOKAIO · GOZYGRID STUDIOS · GOZYGRID STUDIOS` | `ui_page` |
 | `00:03.6 – 00:06.0` | **Logo do Jogo** | `logo_jogo.png` centralizado em destaque | `VERSÃO DEMO 3D` | `arcane` + fade para o mundo |
 | `00:06.0 – 00:13.0` | **Ato I — Vila das Marés** | Avel caminha pela praça viva com NPCs e tochas quentes | `VILA DAS MARÉS / INÍCIO SOLO` | `safe_room_theme` + `tides` |
 | `00:13.0 – 00:18.5` | **Ato II — Iria & Acampamento** | Diálogo rápido com Iria + corte para fogueira e equipe (`Nara` e `Silas`) | `RECRUTAMENTO & BUILDS` | `camp_theme` + `embers` |

@@ -1,12 +1,12 @@
 # Changelog — Elos do Vazio 3D (Demo)
 
-Todas as mudanças relevantes da versão de demonstração pública.  
+Todas as mudanças relevantes da versão de demonstração pública.
 Repositório base (fonte única de verdade): https://github.com/GoKaio/elos-do-vazio
 
 ## `[0.1.0-demo]` — Demo Pública 3D
 
 ### Adicionado
-- **Abertura & Marca Oficial:** Splash screen sequencial (**Godot Engine 4 → GozyGrid Studios / Casa da Foto Studio → `logo_jogo`**) com fade suave, áudio curto e pulo após o primeiro quadro; `logo_jogo` integrado no ícone da janela, tela de título e menu de pausa.
+- **Abertura & Marca Oficial:** Splash screen sequencial (**Godot Engine 4 → GozyGrid Studios → `logo_jogo`**) com fade suave, áudio curto e pulo após o primeiro quadro; `logo_jogo` integrado no ícone da janela, tela de título e menu de pausa.
 - **Início Solo & Progressão de Equipe:** Campanha começa com o Cavaleiro **Avel**; **Nara** (Patrulheira) e **Silas** (Necromante) são recrutados progressivamente conforme marcos da história.
 - **Vila das Marés & Mundo Aberto Contínuo:** 8 NPCs com `grounding` limpo, streaming por setores (`WorldStreamer`) sem teleporte e bloqueios físicos por missão (`QuestGate3D`).
 - **4 Portais de Cripta/Caverna & Mega-Dungeon:** *Cripta dos Ossos*, *Forja Submersa*, *Caldeira do Dragão* e *Cidadela do Vazio* (9 câmaras + elevadores mecânicos internos + puzzles ambientais).

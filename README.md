@@ -5,22 +5,22 @@
 <p align="center">
   <strong>Versão DEMO Pública 3D · Feito em Godot 4</strong><br />
   <img src="assets/brand/logo_studio.png" alt="GozyGrid Studios" width="160" /><br />
-  <em>GoKaio · GozyGrid Studios · Casa da Foto Studio</em>
+  <em>GoKaio · GozyGrid Studios</em>
 </p>
 
 ---
 
 > ### ⚠️ Aviso — Versão DEMO
-> Este repositório distribui a **versão de demonstração jogável** de **Elos do Vazio 3D**.  
+> Este repositório distribui a **versão de demonstração jogável** de **Elos do Vazio 3D**.
 > **Repositório base (fonte única de verdade das regras):** https://github.com/GoKaio/elos-do-vazio
 
 ---
 
 ## 🎬 Trailer Oficial da Demo
 
-https://github.com/user-attachments/assets/c8dfff46-237c-4bb2-ba45-c4be044df6d1
+https://github.com/user-attachments/assets/35ea4c4e-3187-4b7a-a8c3-1a972cc36c6e
 
-- **Versão HD 720p (download direto):** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC, 33.4 MB) na [**Release v0.1.0-demo**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/tag/v0.1.0-demo).
+- **Versão HD 720p (download direto):** `ElosDoVazio_3D_Demo_Trailer.mp4` (1280×720 @ 30 fps, H.264/AAC, 30.6 MB) na [**Release v0.1.0-demo**](https://github.com/GoKaio/elos-do-vazio-3d-demo/releases/tag/v0.1.0-demo).
 - **Roteiro & guia de exportação (GitHub + Instagram Reels/Stories):** [`docs/trailer_storyboard.md`](docs/trailer_storyboard.md).
 
 ---
@@ -37,8 +37,8 @@ https://github.com/user-attachments/assets/c8dfff46-237c-4bb2-ba45-c4be044df6d1
    Get-Content .\ElosDoVazio_3D_Demo_Windows.zip.sha256
    ```
 4. Extraia o `.zip` e execute **`ElosDoVazio_3D_Demo_Setup.exe`** (instalador nativo Inno Setup 6 com atalhos e desinstalador — **não precisa do Godot instalado!**).
-   - SHA-256 do `.zip` (`89.86 MB`): `16c7e010b0fae049f4b8573ab736d14347e356138fee7120041509db027d447a`
-   - SHA-256 do `Setup.exe` (`89.42 MB`): `05b7df798cbaee57ba167a92b40feef471da25872be098c02989810ee142bd42`
+   - SHA-256 do `.zip` (`89.86 MB`): `48bc19a6e7dcec6aecd9babee9efecec05025719962b073aa098cde50ea1f387`
+   - SHA-256 do `Setup.exe` (`89.42 MB`): `7e3df6863aaf7e8b2b6fd40892033cb478269b26d205a8ce26f38a3143600578`
    - O código-fonte do instalador (`installer\ElosDoVazio_Demo.iss`) também acompanha o pacote.
 
 ### Requisitos Mínimos
@@ -51,7 +51,7 @@ https://github.com/user-attachments/assets/c8dfff46-237c-4bb2-ba45-c4be044df6d1
 
 ## ⚔️ Destaques da Demo
 
-- **Abertura Oficial:** Godot Engine 4 → GozyGrid Studios / Casa da Foto Studio → **Elos do Vazio** (`logo_jogo`) com fade suave e pulo após o 1º quadro.
+- **Abertura Oficial:** Godot Engine 4 → GozyGrid Studios → **Elos do Vazio** (`logo_jogo`) com fade suave e pulo após o 1º quadro.
 - **Início Solo + Recrutamento:** Comece com o Cavaleiro **Avel** e desbloqueie **Nara** e **Silas** na história.
 - **Mundo Aberto Contínuo:** Vila das Marés viva (8 NPCs), biomas interligados sem teleporte (`WorldStreamer`) e portões físicos ligados às missões (`QuestGate3D`).
 - **4 Criptas/Cavernas & Mega-Dungeon:** *Cripta dos Ossos*, *Forja Submersa*, *Caldeira do Dragão* e *Cidadela do Vazio* (9 câmaras + elevadores mecânicos).
@@ -84,7 +84,7 @@ https://github.com/user-attachments/assets/c8dfff46-237c-4bb2-ba45-c4be044df6d1
 
 ## 📜 Créditos Preservados
 
-- **Direção e Desenvolvimento:** GoKaio · GozyGrid Studios · Casa da Foto Studio
+- **Direção e Desenvolvimento:** GoKaio · GozyGrid Studios
 - **Repositório Base:** https://github.com/GoKaio/elos-do-vazio
 - **Música e SFX:** Brandon Morris, Justin Nichol, Clint Bellanger, Flare Team / OpenGameArt (ver `CREDITOS_AUDIO.txt`)
 - **Modelos 3D & Animações:** KayKit (Kay Lousberg, CC0) e Quaternius (CC0)
